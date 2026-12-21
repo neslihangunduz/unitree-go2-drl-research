@@ -77,3 +77,11 @@ Deney Grubu B kapsamında algoritmalar tek bir ödül fonksiyonu (Grup A'nın en
 
 ## 5. Sonuç ve Sonraki Adım Notu
 Bu rapor, Hafta 2 kapsamındaki teorik ve hiperparametre çerçevesini kurar; henüz Isaac Lab/skrl koşularını içermediği için literatür ve mimari karşılaştırması niteliğindedir. Hiperparametre ayarında her algoritmaya eşit bütçe ayrılması, sonraki aşamada (Hafta 3: Go2 URDF/PD kontrol tablosu ve Hafta 4+: Isaac Lab deneyleri) adil kıyaslamanın ön koşuludur.
+
+## Kaynakça ve Kapsam Notu
+- Bu rapor henüz Isaac Lab / `skrl` / `rsl_rl` eğitim koşularını içermemektedir; teorik ve hiperparametre düzeyinde karşılaştırmalı özet niteliğindedir.
+- Sutton, R. S., & Barto, A. G. *Reinforcement Learning: An Introduction*.
+- OpenAI Spinning Up in Deep RL — VPG, PPO, DDPG, TD3 ve SAC dokümantasyonu.
+- Schulman, J., et al. (2017). *Proximal Policy Optimization Algorithms*.
+- Haarnoja, T., et al. (2018). *Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor*.
+- Fujimoto, S., et al. (2018). *Addressing Function Approximation Error in Actor-Critic Methods* (TD3).
