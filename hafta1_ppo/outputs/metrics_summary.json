@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    42,
+    100,
+    202
+  ],
+  "metric": "mean_last_20_episodes",
+  "cartpole": {
+    "timesteps": 100000,
+    "single_512": {
+      "mean": 396.2999572753906,
+      "std": 86.01588439941406
+    },
+    "comparison_single_512": {
+      "mean": 396.2999572753906,
+      "std": 86.01588439941406
+    },
+    "comparison_vec_4x128": {
+      "mean": 456.8999938964844,
+      "std": 3.9198241233825684
+    }
+  },
+  "lunarlander": {
+    "timesteps": 1000000,
+    "status": "skipped",
+    "mean_last_20": null,
+    "std_last_20": null
+  }
+}
