@@ -1,0 +1,35 @@
+{
+  "env": "LunarLander-v3",
+  "timesteps": 1000000,
+  "seeds": [
+    42,
+    100,
+    202
+  ],
+  "metric": "mean_last_20_episodes",
+  "mean_last_20": 26.41566102815696,
+  "std_last_20": 111.57185849194839,
+  "per_seed": {
+    "100": {
+      "mean_last_20": 57.62222393882651,
+      "diag": {
+        "trunc_hits": 369,
+        "trunc_boot_hits": 369
+      }
+    },
+    "202": {
+      "mean_last_20": 144.7602509052844,
+      "diag": {
+        "trunc_hits": 343,
+        "trunc_boot_hits": 343
+      }
+    },
+    "42": {
+      "mean_last_20": -123.13549175964002,
+      "diag": {
+        "trunc_hits": 751,
+        "trunc_boot_hits": 751
+      }
+    }
+  }
+}
